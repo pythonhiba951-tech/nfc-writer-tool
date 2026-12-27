@@ -1,0 +1,6 @@
+{
+  "name": "NFCタグ かんたんライター",
+  "description": "USB接続したRaspberry Pi Picoと通信し、NFCタグの読み取り・書き込み・ロックを初心者でも直感的に操作できるWebアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
